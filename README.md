@@ -46,4 +46,4 @@ Se você tiver alguma dúvida ou quiser bater um papo sobre desenvolvimento, sin
 
 * 👤 **LinkedIn:** [Nathaniel Farias](https://linkedin.com/in/nathaniel-farias-562736240/)
 * 📧 **E-mail:** [nathaniel.farias@gmail.com](mailto:nathaniel.farias@gmail.com)
-* 🌐 **Site Oficial:** [nathanielfarias.netlify.app](https://nathanielfarias.netlify.app/)
+* 🌐 **Portfólio:** [nathanielfarias.netlify.app](https://nathanielfarias.netlify.app/)
